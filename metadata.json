@@ -1,0 +1,7 @@
+{
+  "name": "VIBEWAVE",
+  "description": "A premium cinematic personal music website featuring YouTube playlist integration, glassmorphic player, and dynamic visual themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
